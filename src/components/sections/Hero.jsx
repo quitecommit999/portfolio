@@ -14,8 +14,8 @@ export default function Hero() {
   };
   return <section className="personal-hero studio-hero" aria-labelledby="personal-title">
     <div className="studio-hero__backdrop" aria-hidden="true">
-      <Image className="studio-hero__image studio-hero__image--dark" src="/assets/profile/hero-studio-dark-v4.png" alt="" fill sizes="100vw" priority />
-      <Image className="studio-hero__image studio-hero__image--light" src="/assets/profile/hero-studio-light-v4.png" alt="" fill sizes="100vw" priority />
+      <Image className="studio-hero__image studio-hero__image--dark" src="/assets/profile/hero-studio-dark-v5.png" alt="" fill sizes="100vw" priority />
+      <Image className="studio-hero__image studio-hero__image--light" src="/assets/profile/hero-studio-light-v5.png" alt="" fill sizes="100vw" priority />
     </div>
     <div className="container studio-hero__inner">
       <div className="studio-hero__content">
